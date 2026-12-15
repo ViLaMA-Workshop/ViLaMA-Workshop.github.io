@@ -11,6 +11,7 @@ Thumbs.db
 # Local environment files and dependencies
 .env
 .env.*
+*.env
 !.env.example
 .venv/
 venv/
