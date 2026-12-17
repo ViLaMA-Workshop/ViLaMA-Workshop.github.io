@@ -280,7 +280,7 @@ JS adds a compact mobile menu. */
 .nav{
   display:flex;
   align-items:center;
-  gap:25px
+  gap:21px
 }
 .nav a{
   font-size:12px;
@@ -1045,7 +1045,7 @@ summary:hover{
     width:calc(100% - 72px)
   }
   .nav{
-    gap:17px
+    gap:14px
   }
   .nav a{
     font-size:11px
@@ -1089,10 +1089,10 @@ summary:hover{
     min-height:78px
   }
   .nav{
-    gap:14px
+    gap:11px
   }
   .nav a{
-    font-size:11px
+    font-size:10.5px
   }
   .nav .nav-cta{
     padding:9px 11px
@@ -2072,4 +2072,109 @@ summary:hover{
   .topics-grid{grid-template-columns:1fr;gap:18px}
   .topic-list{justify-content:flex-start;gap:18px;height:auto}
   .topic-list p{font-size:18px}
+}
+
+/* Official Sponsor (Hero Strip + Dedicated Section) */
+.sync-logo{
+  display:block;
+  color:var(--ink);
+  transition:color .2s,opacity .2s,transform .2s
+}
+.hero-sponsor{
+  margin-top:26px;
+  padding-top:18px;
+  border-top:1px solid var(--line)
+}
+.hero-sponsor-row{
+  display:inline-flex;
+  align-items:center;
+  gap:16px;
+  flex-wrap:wrap
+}
+.hero-sponsor-label{
+  font:500 10px/1.4 var(--mono);
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--muted)
+}
+.hero-sponsor-divider{
+  width:1px;
+  height:18px;
+  background:var(--line)
+}
+.hero-sponsor-link{
+  display:inline-flex;
+  align-items:center;
+  text-decoration:none;
+  color:var(--ink)
+}
+.hero-sponsor-link .sync-logo{
+  height:24px;
+  width:auto;
+  aspect-ratio:1178/291
+}
+.hero-sponsor-link:hover .sync-logo{
+  color:var(--rust)
+}
+.sponsor-showcase{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:36px;
+  padding:40px 46px;
+  background:var(--white);
+  border:1px solid var(--line);
+  text-decoration:none;
+  transition:border-color .25s,background .25s,transform .25s
+}
+.sponsor-showcase:hover{
+  border-color:var(--ink);
+  transform:translateY(-1px)
+}
+.sponsor-brand-wrap{
+  display:flex;
+  flex-direction:column;
+  gap:10px
+}
+.sponsor-tier{
+  font:500 10px/1.4 var(--mono);
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--rust)
+}
+.sponsor-showcase .sync-logo{
+  height:46px;
+  width:auto;
+  aspect-ratio:1178/291
+}
+.sponsor-visit{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font:500 12px/1.4 var(--mono);
+  letter-spacing:.06em;
+  color:var(--ink);
+  white-space:nowrap;
+  padding-bottom:3px;
+  border-bottom:1px solid var(--line);
+  transition:color .2s,border-color .2s
+}
+.sponsor-showcase:hover .sponsor-visit{
+  color:var(--rust);
+  border-color:var(--rust)
+}
+.sponsor-visit svg{
+  width:14px;
+  height:14px
+}
+@media(max-width:760px){
+  .sponsor-showcase{
+    flex-direction:column;
+    align-items:flex-start;
+    padding:28px 24px;
+    gap:22px
+  }
+  .sponsor-showcase .sync-logo{
+    height:36px
+  }
 }
