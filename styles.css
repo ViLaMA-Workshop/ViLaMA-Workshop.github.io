@@ -2092,26 +2092,28 @@ summary:hover{
   flex-wrap:wrap
 }
 .hero-sponsor-label{
-  font:500 10px/1.4 var(--mono);
+  font:500 11px/1 var(--mono);
   letter-spacing:.14em;
   text-transform:uppercase;
   color:var(--muted)
 }
 .hero-sponsor-divider{
   width:1px;
-  height:18px;
-  background:var(--line)
+  height:20px;
+  background:var(--line);
+  flex:none
 }
 .hero-sponsor-link{
   display:inline-flex;
   align-items:center;
   text-decoration:none;
-  color:var(--ink)
+  color:var(--ink);
+  line-height:0
 }
 .hero-sponsor-link .sync-logo{
-  height:24px;
-  width:auto;
-  aspect-ratio:1178/291
+  height:27px;
+  width:109.3px;
+  flex:none
 }
 .hero-sponsor-link:hover .sync-logo{
   color:var(--rust)
@@ -2134,18 +2136,19 @@ summary:hover{
 .sponsor-brand-wrap{
   display:flex;
   flex-direction:column;
-  gap:10px
+  align-items:flex-start;
+  gap:12px
 }
 .sponsor-tier{
-  font:500 10px/1.4 var(--mono);
+  font:500 11px/1 var(--mono);
   letter-spacing:.14em;
   text-transform:uppercase;
   color:var(--rust)
 }
 .sponsor-showcase .sync-logo{
-  height:46px;
-  width:auto;
-  aspect-ratio:1178/291
+  height:51px;
+  width:206.5px;
+  flex:none
 }
 .sponsor-visit{
   display:inline-flex;
@@ -2175,6 +2178,7 @@ summary:hover{
     gap:22px
   }
   .sponsor-showcase .sync-logo{
-    height:36px
+    height:40px;
+    width:162px
   }
 }
