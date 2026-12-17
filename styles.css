@@ -454,7 +454,7 @@ JS adds a compact mobile menu. */
 .facts{
   border-block:1px solid var(--line);
   display:grid;
-  grid-template-columns:1.45fr 1fr 1fr 1.35fr;
+  grid-template-columns:1.2fr 1.85fr 0.9fr 1fr;
   padding-block:25px;
   gap:25px
 }
@@ -960,9 +960,24 @@ summary:hover{
   border-top:1px solid var(--resource-line);
   padding-top:23px
 }
+.venue-item+.venue-item{
+  border-top:1px solid var(--resource-line);
+  margin-top:20px;
+  padding-top:20px
+}
+.venue-details .eyebrow{
+  font-size:11px;
+  line-height:1.6;
+  color:var(--muted);
+  margin-bottom:4px
+}
 .venue-details p{
   font-size:15px;
-  line-height:1.9
+  line-height:1.75
+}
+.venue-details strong{
+  font-weight:600;
+  color:var(--ink)
 }
 .venue-details a{
   display:block;

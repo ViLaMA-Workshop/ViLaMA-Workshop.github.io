@@ -28,6 +28,7 @@ __pycache__/
 # Local Sites preview settings and temporary repository credentials
 /.openai/
 .site-workflow*
+temp-*.html
 
 # Packaged downloads; source assets and source-copy.json stay versioned
 *.tar.gz

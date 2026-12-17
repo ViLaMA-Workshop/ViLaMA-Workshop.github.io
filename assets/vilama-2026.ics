@@ -8,7 +8,7 @@ DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:ViLaMA 2026
-LOCATION:Indian Statistical Institute\, Kolkata
+LOCATION:106 (1st floor)\, C. R. Rao Bhavan\, Indian Statistical Institute Kolkata
 DESCRIPTION:First Workshop on Vision Language Models and Applications
 STATUS:CONFIRMED
 END:VEVENT
