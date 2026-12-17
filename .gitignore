@@ -31,6 +31,7 @@ __pycache__/
 temp-*.html
 [Aa]bstract*.txt
 *.docx
+*.csv
 
 # Packaged downloads; source assets and source-copy.json stay versioned
 *.tar.gz
