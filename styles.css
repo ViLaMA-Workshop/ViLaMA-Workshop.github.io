@@ -334,7 +334,7 @@ JS adds a compact mobile menu. */
   margin-right:8px
 }
 .hero{
-  padding:16px 0 0;
+  padding:29px 0 0;
   overflow:hidden
 }
 .hero-overline{
@@ -355,12 +355,12 @@ JS adds a compact mobile menu. */
   gap:20px;
   align-items:stretch;
   position:relative;
-  padding:12px 0 40px
+  padding:14px 0 42px
 }
 .hero-copy{
   display:flex;
   flex-direction:column;
-  padding-top:10px
+  padding-top:14px
 }
 .hero h1{
   color:var(--title-rest);
@@ -1041,10 +1041,10 @@ summary:hover{
 }
 @media(min-width:1500px){
   .hero{
-    padding-top:22px
+    padding-top:35px
   }
   .hero-grid{
-    padding-block:16px 48px
+    padding-block:16px 52px
   }
   .hero h1{
     font-size:82px
@@ -1115,11 +1115,11 @@ summary:hover{
     font-size:19px
   }
   .hero{
-    padding-top:14px
+    padding-top:20px
   }
   .hero-grid{
     gap:12px;
-    padding-block:12px 32px
+    padding-block:14px 34px
   }
   .hero h1{
     font-size:clamp(40px,5.9vw,60px)
@@ -1265,7 +1265,7 @@ summary:hover{
     padding:8px 13px
   }
   .hero{
-    padding-top:12px
+    padding-top:15px
   }
   .hero-overline{
     font-size:8px;
@@ -1275,7 +1275,7 @@ summary:hover{
   .hero-grid{
     grid-template-columns:1fr;
     padding-top:12px;
-    padding-bottom:26px;
+    padding-bottom:27px;
     gap:15px
   }
   .hero h1{
