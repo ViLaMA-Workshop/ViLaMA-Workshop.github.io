@@ -1672,8 +1672,395 @@ summary:hover{
   .section-head,.person-photo,h3{
     break-after:avoid
   }
-  .schedule tr,.topic-list li{
+  .schedule tr,.topic-list li,.speaker-row,.paper-item,.prog-row--keynote,.prog-row--break,.prog-row--compact{
     break-inside:avoid
+  }
+  .prog-time{
+    position:static
+  }
+  .speaker-portrait{
+    max-height:220px;
+    min-height:0;
+    position:relative
+  }
+  .speaker-portrait img{
+    position:static
+  }
+  .paper-pdf-tag{
+    display:none
+  }
+}
+
+/* Full-day Workshop Schedule & Alternating Invited Speakers */
+#program .section-body{
+  margin-left:0
+}
+.program-timeline{
+  border-top:1px solid var(--ink)
+}
+.prog-row{
+  display:grid;
+  grid-template-columns:225px minmax(0,1fr);
+  gap:40px;
+  padding-block:22px;
+  border-bottom:1px solid var(--line);
+  align-items:start
+}
+.prog-row--compact{
+  padding-block:16px;
+  align-items:baseline
+}
+.prog-row--break{
+  padding-block:14px;
+  align-items:baseline;
+  background:linear-gradient(90deg,transparent 0,var(--sage) 265px,var(--sage) 100%)
+}
+.prog-row--keynote{
+  padding-block:26px;
+  background:linear-gradient(90deg,transparent 0,var(--sage) 265px,var(--sage) 100%)
+}
+.prog-time{
+  font:500 13.5px/1.6 var(--mono);
+  color:var(--ink);
+  white-space:nowrap;
+  position:sticky;
+  top:96px
+}
+.prog-row--break .prog-time{
+  color:var(--muted)
+}
+.prog-session-tag{
+  display:block;
+  font:500 10px/1.5 var(--mono);
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-top:4px
+}
+.prog-body{
+  min-width:0
+}
+.prog-row--break .prog-body,.prog-row--keynote .prog-body{
+  padding-inline:22px
+}
+.prog-row--keynote .prog-body{
+  border-left:3px solid var(--rust)
+}
+.prog-simple-title{
+  font:500 20px/1.35 var(--serif);
+  color:var(--ink)
+}
+.prog-break-title{
+  font:500 13px/1.5 var(--mono);
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--muted)
+}
+.prog-keynote-badge{
+  display:inline-block;
+  font:600 10.5px/1.4 var(--mono);
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--rust);
+  margin-bottom:6px
+}
+.prog-keynote-title{
+  font:500 21px/1.35 var(--serif);
+  color:var(--ink);
+  margin-bottom:6px
+}
+.prog-keynote-speaker{
+  font:500 15.5px/1.5 var(--sans);
+  color:var(--text)
+}
+.prog-keynote-speaker a{
+  color:inherit;
+  text-decoration:none
+}
+.prog-keynote-speaker a:hover{
+  color:var(--rust);
+  text-decoration:underline;
+  text-underline-offset:4px
+}
+.prog-session-title{
+  font:600 11.5px/1.4 var(--mono);
+  letter-spacing:.11em;
+  text-transform:uppercase;
+  color:var(--rust);
+  margin-bottom:14px;
+  padding-bottom:8px;
+  border-bottom:1px solid var(--line)
+}
+.paper-list{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:flex;
+  flex-direction:column
+}
+.paper-item{
+  display:grid;
+  grid-template-columns:48px minmax(0,1fr);
+  gap:16px;
+  align-items:start
+}
+.paper-item+.paper-item{
+  margin-top:16px;
+  padding-top:16px;
+  border-top:1px dashed var(--line)
+}
+.paper-id{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  font:600 11px/1 var(--mono);
+  letter-spacing:.02em;
+  color:var(--rust);
+  background:var(--sage);
+  border:1px solid var(--resource-line);
+  border-radius:2px;
+  padding:6px;
+  margin-top:2px;
+  text-decoration:none;
+  transition:background .2s,color .2s,border-color .2s
+}
+.paper-id:hover{
+  background:var(--rust);
+  color:var(--white);
+  border-color:var(--rust)
+}
+.paper-title{
+  font:500 17.5px/1.42 var(--serif);
+  color:var(--ink)
+}
+.paper-link{
+  color:inherit;
+  text-decoration:none;
+  transition:color .2s
+}
+.paper-link:hover{
+  color:var(--rust);
+  text-decoration:underline;
+  text-underline-offset:4px
+}
+.paper-pdf-tag{
+  display:inline-block;
+  font:600 9.5px/1 var(--mono);
+  letter-spacing:.08em;
+  color:var(--rust);
+  border:1px solid var(--resource-line);
+  background:var(--sage);
+  border-radius:2px;
+  padding:2px 5px;
+  margin-left:6px;
+  vertical-align:middle;
+  text-decoration:none
+}
+.paper-authors{
+  font:400 14px/1.55 var(--sans);
+  color:var(--muted);
+  margin-top:4px
+}
+.speakers-stack{
+  display:flex;
+  flex-direction:column;
+  border-top:1px solid var(--ink)
+}
+.speaker-row{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 365px;
+  gap:52px;
+  align-items:stretch;
+  padding-block:44px;
+  border-bottom:1px solid var(--line)
+}
+.speaker-row--photo-left{
+  grid-template-columns:365px minmax(0,1fr)
+}
+.speaker-row--photo-left .speaker-portrait{
+  order:-1
+}
+.speaker-row:last-child{
+  border-bottom:0;
+  padding-bottom:0
+}
+.speaker-content{
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  padding-bottom:8px
+}
+.speaker-slot{
+  font:500 11px/1.5 var(--mono);
+  letter-spacing:.13em;
+  text-transform:uppercase;
+  color:var(--rust);
+  margin-bottom:8px
+}
+.speaker-content h3{
+  font:400 clamp(26px,2.6vw,34px)/1.2 var(--serif);
+  letter-spacing:-.02em;
+  margin-bottom:10px
+}
+.speaker-content h3 a{
+  color:inherit;
+  text-decoration:none
+}
+.speaker-content h3 a:hover{
+  color:var(--rust);
+  text-decoration:underline;
+  text-underline-offset:4px
+}
+.speaker-info{
+  font-size:15px;
+  line-height:1.65;
+  color:var(--muted)
+}
+.speaker-info .speaker-affil{
+  color:var(--text);
+  font-weight:500
+}
+.speaker-info .speaker-email{
+  font-size:13.5px;
+  margin-top:2px
+}
+.speaker-talk{
+  margin-top:22px;
+  padding-top:18px;
+  border-top:1px solid var(--line)
+}
+.speaker-talk-title{
+  font:500 19px/1.4 var(--serif);
+  color:var(--ink);
+  margin:0 0 10px
+}
+.speaker-talk-label{
+  display:inline-block;
+  font:500 10px/1.4 var(--mono);
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--rust);
+  margin-right:8px
+}
+.speaker-abstract{
+  font-size:15.5px;
+  line-height:1.72;
+  color:var(--text);
+  text-align:justify;
+  text-justify:inter-word
+}
+.speaker-portrait{
+  background:var(--portrait-bg);
+  width:100%;
+  height:100%;
+  min-height:385px;
+  overflow:hidden;
+  position:relative
+}
+.speaker-portrait img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 22%;
+  filter:saturate(.65);
+  transition:filter .3s,transform .4s
+}
+.speaker-portrait img.pos-sriparna{
+  object-position:center 30%
+}
+.speaker-row:hover .speaker-portrait img{
+  filter:saturate(1);
+  transform:scale(1.025)
+}
+@media(max-width:1150px){
+  .prog-row{
+    grid-template-columns:170px minmax(0,1fr);
+    gap:35px
+  }
+  .prog-row--break,.prog-row--keynote{
+    background:linear-gradient(90deg,transparent 0,var(--sage) 205px,var(--sage) 100%)
+  }
+}
+@media(max-width:1020px){
+  .speaker-row{
+    grid-template-columns:minmax(0,1fr) 300px;
+    gap:36px;
+    padding-block:36px
+  }
+  .speaker-row--photo-left{
+    grid-template-columns:300px minmax(0,1fr)
+  }
+}
+@media(max-width:960px){
+  .prog-row{
+    grid-template-columns:150px minmax(0,1fr);
+    gap:25px
+  }
+  .prog-row--break,.prog-row--keynote{
+    background:linear-gradient(90deg,transparent 0,var(--sage) 175px,var(--sage) 100%)
+  }
+  .prog-time{
+    font-size:12.5px
+  }
+}
+@media(max-width:820px){
+  .speaker-row,.speaker-row--photo-left{
+    grid-template-columns:1fr;
+    gap:22px;
+    padding-block:32px
+  }
+  .speaker-content{
+    padding-bottom:0
+  }
+  .speaker-portrait{
+    order:-1;
+    max-width:320px;
+    height:auto;
+    min-height:0;
+    aspect-ratio:4/4.4
+  }
+  .speaker-portrait img{
+    position:static
+  }
+  .speaker-abstract{
+    font-size:15px
+  }
+}
+@media(max-width:760px){
+  .prog-row{
+    grid-template-columns:1fr;
+    gap:10px;
+    padding-block:18px
+  }
+  .prog-row--break,.prog-row--keynote{
+    background:var(--sage);
+    padding-inline:16px
+  }
+  .prog-row--break .prog-body,.prog-row--keynote .prog-body{
+    padding-inline:0
+  }
+  .prog-row--keynote .prog-body{
+    padding-left:14px
+  }
+  .prog-time{
+    position:static
+  }
+  .prog-session-tag{
+    display:inline;
+    margin-top:0;
+    margin-left:10px
+  }
+  .paper-item{
+    grid-template-columns:42px minmax(0,1fr);
+    gap:12px
+  }
+  .paper-title{
+    font-size:16px
+  }
+  .paper-authors{
+    font-size:13px
   }
 }
 
