@@ -456,7 +456,7 @@ JS adds a compact mobile menu. */
   border-top:1px solid var(--line);
   margin-top:auto;
   padding-top:12px;
-  height:42px;
+  height:48px;
   font:9px/1 var(--mono);
   letter-spacing:.07em;
   color:var(--muted)
@@ -2098,7 +2098,7 @@ summary:hover{
   align-items:center;
   margin-top:auto;
   padding-top:12px;
-  height:42px;
+  height:48px;
   border-top:1px solid var(--line)
 }
 .hero-sponsor-row{
@@ -2115,7 +2115,7 @@ summary:hover{
 }
 .hero-sponsor-divider{
   width:1px;
-  height:20px;
+  height:24px;
   background:var(--line);
   flex:none
 }
@@ -2127,8 +2127,8 @@ summary:hover{
   line-height:0
 }
 .hero-sponsor-link .sync-logo{
-  height:27px;
-  width:109.3px;
+  height:33px;
+  width:133.6px;
   flex:none
 }
 .hero-sponsor-link:hover .sync-logo{
@@ -2162,8 +2162,8 @@ summary:hover{
   color:var(--rust)
 }
 .sponsor-showcase .sync-logo{
-  height:51px;
-  width:206.5px;
+  height:64px;
+  width:259.1px;
   flex:none
 }
 .sponsor-visit{
@@ -2210,7 +2210,7 @@ summary:hover{
     gap:22px
   }
   .sponsor-showcase .sync-logo{
-    height:40px;
-    width:162px
+    height:48px;
+    width:194.3px
   }
 }
