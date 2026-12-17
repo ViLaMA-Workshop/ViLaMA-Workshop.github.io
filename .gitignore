@@ -29,6 +29,7 @@ __pycache__/
 /.openai/
 .site-workflow*
 temp-*.html
+[Aa]bstract*.txt
 
 # Packaged downloads; source assets and source-copy.json stay versioned
 *.tar.gz
