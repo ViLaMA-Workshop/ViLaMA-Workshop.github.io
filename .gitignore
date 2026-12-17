@@ -30,6 +30,7 @@ __pycache__/
 .site-workflow*
 temp-*.html
 [Aa]bstract*.txt
+*.docx
 
 # Packaged downloads; source assets and source-copy.json stay versioned
 *.tar.gz
