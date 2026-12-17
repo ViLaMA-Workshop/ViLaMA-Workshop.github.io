@@ -1791,6 +1791,9 @@ summary:hover{
   padding-bottom:8px;
   border-bottom:1px solid var(--line)
 }
+.prog-session-title--sub{
+  margin-top:28px
+}
 .paper-list{
   list-style:none;
   margin:0;
